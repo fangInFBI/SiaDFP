@@ -1,6 +1,8 @@
 # SiaDFP · Hard drive failure prediction from SMART data
 
-**[IEEE Transactions on Services Computing, 2024](https://doi.org/10.1109/TSC.2024.3394692)** · [Full paper](https://www.bingoxia.cn/publication/2024-TSC-fang-SiaDFP.pdf) · [Results](#results) · [Code and data](#code-and-data) · [Citation](#citation) · [Project page](https://fanginfbi.github.io/SiaDFP/)
+> **Main repository:** [coderxor/SiaDFP](https://github.com/coderxor/SiaDFP), the address cited in the paper. · [Project page](https://coderxor.github.io/SiaDFP/)
+
+**[IEEE Transactions on Services Computing, 2024](https://doi.org/10.1109/TSC.2024.3394692)** · [Full paper](https://www.bingoxia.cn/publication/2024-TSC-fang-SiaDFP.pdf) · [Results](#results) · [Code and data](#code-and-data) · [Citation](#citation)
 
 Can a hard disk drive (HDD) warn us that it is about to fail? SiaDFP compares two consecutive segments of **the same drive’s SMART time series**. A Siamese neural network learns how much the drive’s behavior has changed. The paper evaluates this approach to disk failure prediction on **Backblaze** and **Baidu** data.
 

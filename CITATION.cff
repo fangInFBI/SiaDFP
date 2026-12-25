@@ -5,7 +5,7 @@ license: MIT
 title: "SiaDFP"
 authors:
   - name: "SiaDFP contributors"
-repository-code: "https://github.com/fangInFBI/SiaDFP"
+repository-code: "https://github.com/coderxor/SiaDFP"
 keywords:
   - hard drive failure prediction
   - SMART time series
