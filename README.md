@@ -40,11 +40,6 @@ The [paper](https://www.bingoxia.cn/publication/2024-TSC-fang-SiaDFP.pdf#page=11
 - [dataset](./dataset): training and test arrays in `dataset/dataset-2/`. `dataset/dataset-1/` holds only `test_label.npy`.
 - [Data folder on Dropbox](https://www.dropbox.com/scl/fo/ehqrmzkx9ndz5gfmfommx/h?dl=0&rlkey=fasg953wzlq01gwk0gjnimekk): the download provided with this code.
 
-**Before you run it:** this is research code and needs edits to run.
-
-- `SiaDFP/trainTest.py` imports the model from a module named `SiaDFP`, but the class is defined in `SiaDFPNet.py`.
-- `SiaDFP/loadData.py` and `baselines/trainTestDLModel.py` join the data directory and file name without a `/`. Check the data paths before training.
-
 For a new experiment with raw SMART logs, see [Backblaze Drive Stats](https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data). Recreating the paper's inputs requires selecting drives, building windows, and matching the sampling protocol in Section V-A.
 
 ## Citation
