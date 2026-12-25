@@ -36,6 +36,7 @@ The authors resampled the data and then randomly split samples 80/20 into traini
 
 ## Citation
 
+{% raw %}
 ```bibtex
 @article{Fang2024SiaDFP,
   author  = {Fang, Xiaoyu and Guan, Wenbai and Li, Jiawen and Cao, Chenhan and Xia, Bin},
@@ -48,3 +49,4 @@ The authors resampled the data and then randomly split samples 80/20 into traini
   doi     = {10.1109/TSC.2024.3394692}
 }
 ```
+{% endraw %}
