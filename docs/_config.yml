@@ -1,0 +1,6 @@
+title: SiaDFP
+description: Hard drive failure prediction from SMART time series with a Siamese network and change point detection (IEEE TSC 2024).
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

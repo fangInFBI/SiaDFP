@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use SiaDFP in your research, please cite the journal article below."
+type: software
+license: MIT
+title: "SiaDFP"
+authors:
+  - name: "SiaDFP contributors"
+repository-code: "https://github.com/fangInFBI/SiaDFP"
+keywords:
+  - hard drive failure prediction
+  - SMART time series
+  - change point detection
+  - Siamese neural networks
+  - class imbalance
+  - Backblaze
+preferred-citation:
+  type: article
+  title: "SiaDFP: A Disk Failure Prediction Framework Based on Siamese Neural Network in Large-Scale Data Center"
+  authors:
+    - family-names: Fang
+      given-names: Xiaoyu
+    - family-names: Guan
+      given-names: Wenbai
+    - family-names: Li
+      given-names: Jiawen
+    - family-names: Cao
+      given-names: Chenhan
+    - family-names: Xia
+      given-names: Bin
+  journal: "IEEE Transactions on Services Computing"
+  year: 2024
+  volume: 17
+  issue: 5
+  start: 2890
+  end: 2903
+  doi: "10.1109/TSC.2024.3394692"
