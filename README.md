@@ -17,7 +17,23 @@ Take a 60-day history from a Seagate ST4000DM000 drive. Compare the first 30 day
 | How different are the two periods? | Two encoders share their weights. The model flags a drive when the distance between their representations exceeds a threshold. |
 | How does training handle class imbalance? | Region Balanced Sampling selects healthy examples from different regions of each cluster. Sliding windows add examples from failing drives. |
 
+## Architecture
+
+![SiaDFP framework: two parameter-sharing sub-networks compare the first and second halves of a SMART window, using CP-MAP and 2D attention](assets/framework.png)
+
+**Overall framework** (Fig. 10).
+
+![Feature integration component: convolution, max pooling, LSTM and fully connected layers](assets/feature-integration.png)
+
+**Feature integration component** inside each sub-network (Fig. 12).
+
+<sub>© 2024 IEEE, reproduced from Fang et al., *IEEE Transactions on Services Computing* 17(5). Not covered by the MIT License.</sub>
+
 ## Results
+
+![F1 scores of SiaDFP and baselines on the three datasets](assets/results-f1.png)
+
+The chart shows the named baselines from Table II, without their attention or CP-MAP variants.
 
 The [paper](https://www.bingoxia.cn/publication/2024-TSC-fang-SiaDFP.pdf#page=11) reports the following F1 scores in Table II. The middle column of scores shows the effect of adding 2D attention to the base architecture. The full model also includes CP-MAP.
 
